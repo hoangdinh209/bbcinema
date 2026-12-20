@@ -1,0 +1,32 @@
+@charset "UTF-8";
+/* Cùng phông Be Vietnam Pro với giao diện khách hàng (React) để Admin, đăng nhập và thanh toán mô phỏng nhìn đồng bộ. */
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap");
+
+body.admin-workspace, body.auth-page, body.catalog-manager, body.payment-page {
+  font-family: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.brand-logo {
+  display: block;
+  flex: none;
+  width: 64px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.brand-logo > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.page-header .brand-logo { width: 64px; }
+.topbar .brand-logo { width: 60px; }
+.admin-brand { justify-content: center; }
+.admin-brand .brand-logo { width: 76px; }
+.admin-sidebar-caption { padding-left: 0; text-align: center; margin-top: 9px !important; }
+@media (max-width: 560px) {
+  .page-header .brand-logo, .topbar .brand-logo { width: 48px; }
+}
